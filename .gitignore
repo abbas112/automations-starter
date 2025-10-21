@@ -1,0 +1,14 @@
+# venvs
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# dotenv
+.env
+
+# build artifacts
+dist/
+build/
+*.egg-info/
